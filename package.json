@@ -16,6 +16,6 @@
     "dependencies": {
         "commander": "^10.0.0",
         "prompt-sync": "^4.2.0",
-        "puppeteer": "^19.8.2"
+        "puppeteer": "^25.1.0"
     }
 }
